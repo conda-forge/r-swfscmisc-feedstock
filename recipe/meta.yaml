@@ -3,7 +3,7 @@
 
 package:
   name: r-swfscmisc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 85fb1745ea7ef2e6b1b381d610df0775c6818adaee83b59fe9238c860f491ad8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
